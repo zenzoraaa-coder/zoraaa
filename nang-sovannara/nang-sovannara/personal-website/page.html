@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Profile Website - Landing Page</title>
+  <link rel="stylesheet" href="https://public.codepenassets.com/css/normalize-5.0.0.min.css">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto+Slab:700">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Montserrat:400,700">
+  <link rel="stylesheet" href="./styles/style.css">
+</head>
+<body>
+  <div class="wrapper active">
+    <canvas id="stars"></canvas>
+    <canvas id="profile-image-canvas"></canvas>
+
+    <div class="container">
+      <div class="loader" id="loader">
+        <a href="#">❤️</a>
+        <a href="#">❤️</a>
+        <a href="#">❤️</a>
+        <a href="#">❤️</a>
+        
+      </div>
+      
+      <div class="template" data-template="home" id="home">
+       <!-- To update content, edit content-data.js file -->
+      <!-- Content is dynamically rendered here via script/render-content.js file-->
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/mobile-detect/1.4.3/mobile-detect.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r72/three.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/2.2.4/jquery.min.js"></script>
+  <script src="script/main.js" type="module"></script>
+</body>
+</html>
